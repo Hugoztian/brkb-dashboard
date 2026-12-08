@@ -1,5 +1,5 @@
 {
- "built_sgt": "2026-12-07 08:50",
+ "built_sgt": "2026-12-08 08:48",
  "src": {
   "q10": [
    "Form 10-Q for quarter ended 30 Sep 2026 (posted on berkshirehathaway.com 7 Nov 2026; signed 7 Nov 2026). Filed on EDGAR 9 Nov 2026, accession 0001193125-26-452412. This page still uses the Berkshire PDF. Shareholders’ equity in the EDGAR filing is $761,368m, the same figure.",
@@ -750,12 +750,17 @@
   "hi": 628,
   "n": 4,
   "rating": "Hold (1 Strong Buy / 2 Hold / 1 Sell)",
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "via": [
    "StockAnalysis (S&P Global Market Intelligence)",
    "https://stockanalysis.com/stocks/brk.b/forecast/"
   ],
   "notes": [
+   [
+    "2026-12-08",
+    "Class B consensus on StockAnalysis (S&P Global), fetched this scan, is unchanged on price and rating. Avg $564.67, low $510, median $556, high $628, 4 analysts. The consensus word is still Hold. The December ratings column is still 1 Strong Buy / 2 Hold / 1 Sell. The price-target line is still last updated 22 Oct 2026. The data-sources line is still last updated 20 Nov 2026. Last checked is still 4 Dec 2026. The forecast page has rolled to the Monday close of $576.28 at 4:00 PM EST, so the printed gaps (2.01% lower, 11.50% lower, 3.52% lower, 8.97% higher) are versus that close, which is the CNBC last and not the Worker regular last sale of $576.33. After-hours on that page is $577.73 at 7:26 PM EST. The DBS row prints −6.30%. No row is dated 7 or 8 Dec. Class A targets are unchanged at $826,601, low $765,000, median $799,500, high $942,405, Hold. That page shows the Monday close of $865,565, which matches the Worker regular print, so the average is 4.50% lower, the low 11.62% lower, the median 7.63% lower and the high 8.88% higher. The December Class A column is still 1 Strong Buy / 1 Hold / 2 Sell. Data-sources last updated 9 Nov 2026. Last checked is now 7 Dec 2026. At the prior scan it was still 23 Nov 2026. After-hours on the Class A page is $865,565 at 7:00 PM EST, unchanged. TipRanks’ average is still $628. dateModified is still 2026-11-20. It has not rolled off Friday’s $581.95 close, so the upside it prints is still 7.91%. Visible rating unchanged: Moderate Buy, 1 Buy / 1 Hold / 0 Sell. The DBS row still prints −7.21%. MarketBeat’s target is still $628. Its headline consensus is still Moderate Buy (1 Buy, 1 Hold). The comparison table on the same page now also prints Moderate Buy. It prints $575.85 and upside of 9.06%. That $575.85 print is not the scan price. Schema dateModified is still 2026-11-20. The ratings window is labelled 12/7/25 to 12/7/26. The page says it was last refreshed Monday at 07:36 PM ET. A pros-and-cons block still says the stock is trading at $581.24 and that cash and Treasury bills were $377 billion. Those lines are not used. The stored consensus on this page remains the unchanged StockAnalysis set. Third-party; aggregators disagree. https://stockanalysis.com/stocks/brk.b/forecast/ https://stockanalysis.com/stocks/brk.a/forecast/ https://www.tipranks.com/stocks/brk.b/forecast https://www.marketbeat.com/stocks/NYSE/BRK-B/forecast/",
+    "https://stockanalysis.com/stocks/brk.b/forecast/"
+   ],
    [
     "2026-12-07",
     "Class B consensus on StockAnalysis (S&P Global), fetched this scan, is unchanged on price and rating. Avg $564.67, low $510, median $556, high $628, 4 analysts. The consensus word is still Hold. The December ratings column is still 1 Strong Buy / 2 Hold / 1 Sell. The price-target line is still last updated 22 Oct 2026. The data-sources line is still last updated 20 Nov 2026. Last checked is still 4 Dec 2026. The forecast page has now rolled to the Friday close of $581.95 at 4:00 PM EST, so the printed gaps (2.97% lower, 12.36% lower, 4.46% lower, 7.91% higher) are versus that close, which is the CNBC last and not the Worker regular last sale of $581.465. After-hours on that page is $583.06 at 7:59 PM EST. The DBS row prints −7.21%. No row is dated 5, 6 or 7 Dec. Class A targets are unchanged at $826,601, Hold. That page still shows the $873,200 close, so the average is 5.34% lower. Its after-hours print is $872,062 at 7:00 PM EST. Data-sources last updated 9 Nov 2026. Last checked is still 23 Nov 2026. TipRanks’ average is still $628. dateModified is still 2026-11-20. It has rolled to the Friday $581.95 close, so the upside it prints is 7.91%. Visible rating unchanged: Moderate Buy, 1 Buy / 1 Hold / 0 Sell. MarketBeat’s target is still $628. Its headline consensus now prints Moderate Buy (1 Buy, 1 Hold). A comparison table on the same page still says Hold. It prints $581.24, which is not the scan price, and upside of 8.05%. Schema dateModified is still 2026-11-20. Third-party; aggregators disagree."
@@ -898,7 +903,7 @@
  },
  "next": {
   "date": "2027-01-25",
-  "note": "0.203% yen notes mature Mon 25 Jan 2027 (¥23.0bn). The ¥73.4bn 0.955% notes matured Fri 27 Nov 2026. The 19 Nov 8-K (accession 0001193125-26-468549) states that the ¥182.3bn notes were issued on 19 Nov 2026. The 17 Nov 424B5 says proceeds are for general corporate purposes, including refinancing both series. No filing dated 20 Nov through 7 Dec, re-checked on this 7 Dec scan, says the 0.955% notes have been repaid. Buybacks since 30 Sep stay $0.",
+  "note": "0.203% yen notes mature Mon 25 Jan 2027 (¥23.0bn). The ¥73.4bn 0.955% notes matured Fri 27 Nov 2026. The 19 Nov 8-K (accession 0001193125-26-468549) states that the ¥182.3bn notes were issued on 19 Nov 2026. The 17 Nov 424B5 says proceeds are for general corporate purposes, including refinancing both series. No filing dated 20 Nov through 8 Dec, re-checked on this 8 Dec scan, says the 0.955% notes have been repaid. Buybacks since 30 Sep stay $0.",
   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526465047/d86634d424b5.htm"
  },
  "people": [
@@ -1095,6 +1100,11 @@
   ]
  ],
  "news": [
+  [
+   "2026-12-08",
+   "Tuesday scan. Prices are the Mon 7 Dec US regular session. Monday’s cash session had closed. Quotes were fetched at 19:45 ET on Mon 7 Dec (08:45 SGT on Tue 8 Dec; Worker fetched_et 2026-12-07 19:45:44 ET). The Worker session label was After-hours. Scan P/B uses the Micron shared Worker regular last sale, BRK.B $576.33 at 15:59:59 ET. Worker main is after-hours $577.3309 at 19:44:53 ET and is not the scan P/B. Nasdaq’s closed print matches $576.33. CNBC’s last is $576.28. No Berkshire or Buffett filing is dated 7 or 8 Dec. The 0.955% yen notes are still not stated as repaid. No new share transfer is in a filing. Street targets are unchanged. No new Berkshire release and no new Berkshire, Abel, or Buffett clip is added.",
+   "https://micron-dashboard.cashcache.workers.dev/api/quote?symbol=BRK.B"
+  ],
   [
    "2026-12-07",
    "Monday light refresh. The US cash session for Mon 7 Dec has not opened. It is Sunday evening in New York. Prices are still the Fri 4 Dec US regular session. Quotes were fetched at 19:50 ET on Sun 6 Dec (08:50 SGT on Mon 7 Dec; Worker fetched_et 2026-12-06 19:50:55 ET). The Worker session label was Market closed. This is a light refresh: the regular-session mark is unchanged, and live book value does not move. Scan P/B uses the Micron shared Worker regular last sale, BRK.B $581.465 at 15:59:59 ET on Fri 4 Dec. Worker main is after-hours $583.06 at 19:59:17 ET and is not the scan P/B. Nasdaq’s closed print matches $581.465. CNBC’s last is still $581.95. No Berkshire or Buffett filing is dated 5, 6 or 7 Dec. The 0.955% yen notes are still not stated as repaid. CNBC on 5 Dec, citing the AP, reports that Howard Buffett said Warren was buried Thursday in a small ceremony. No new share transfer is in a filing. California’s 1 Dec complaint against Pilot and Tartan is an allegation and is not a Berkshire filing. Street targets are unchanged. No new CNBC clip dated 5–7 Dec is added. https://micron-dashboard.cashcache.workers.dev/api/quote?symbol=BRK.B"
@@ -1598,6 +1608,54 @@
  ],
  "whatsNewThisWeek": [
   {
+   "date": "2026-12-08",
+   "headline": "BRK.B Worker regular last sale $576.33",
+   "detail": "Monday 7 Dec regular session, fetched Tue 8 Dec at 19:45 ET on Mon 7 Dec (08:45 SGT; Worker fetched_et 2026-12-07 19:45:44 ET). The Worker session label was After-hours. Monday’s US cash session had closed. Scan P/B uses the Micron shared Worker regular last sale, BRK.B $576.33 at 15:59:59 ET (04:59 SGT on 8 Dec). Worker prev_close is $581.95 dated 4 Dec. The regular change versus that previous close is −$5.62 / −0.9657% (feed pct −0.9657%). Versus Friday’s Worker regular last sale of $581.465 the change is −$5.135 / −0.883%. The regular print matches Nasdaq’s closed print of $576.33 (secondary data; net change −$5.62 / −0.97%; timestamp Closed at Dec 7, 2026 4:00 PM ET). Nasdaq’s primary print at this fetch is after-hours $577.40 at Dec 7, 2026 7:46 PM ET (+$1.07 / +0.19%) and is not the scan P/B. The regular print is $0.05 above the CNBC last of $576.28. Worker main is after-hours $577.3309 at 19:44:53 ET (change +$1.0009 / +0.1737% versus the regular print). That print is not the scan P/B. CNBC last is $576.28 (−$5.67 / −0.97% vs previous close $581.95; open $585.79, high $587.87, low $575.10, volume 3,260,063; status POST_MKT; time 4:10 PM EST). CNBC extended is $577.33 at 7:44:53 PM EST (+$1.05 / +0.18%). StockAnalysis shows the Monday close of $576.28 at 4:00 PM EST and after-hours $577.73 at 7:26 PM EST. Neither the CNBC last, the StockAnalysis after-hours print, nor the Nasdaq primary print is the scan price. The 52-week range on Nasdaq is still $464.01–$596.92. Monday’s high of $587.87 is below that high. BRK.A Worker regular is $865,565 at 16:00:00 ET, with no extended print. Change versus prev_close $873,200 dated 4 Dec is −$7,635 / −0.8744%. CNBC Class A last is $865,565.00 (status REG_MKT; time 4:10 PM EST). StockAnalysis Class A shows the same $865,565 close at 4:00 PM EST and after-hours unchanged at 7:00 PM EST.",
+   "url": "https://micron-dashboard.cashcache.workers.dev/api/quote?symbol=BRK.B"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Live BV $359.21 per B share; quarter-end was $357.73",
+   "detail": "Monday 7 Dec regular marks replace Friday’s. 30 Sep equity $761,368m ÷ 1,418,900 A-equivalent shares = $357.73. Worker GOOGL $287.77 / GOOG $283.97 and the other names at the Mon 7 Dec CNBC last change fair value by +$3,986m pre-tax, +$3,149m after 21% tax. Live equity $764,517m. 13F mark-to-market $308,945m versus $304,197m at 30 Sep. Alphabet Class A is −$4,437m and Class C is −$1,543m versus the 30 Sep closes; the other fair-value lines net +$9,966m. Those three components are each rounded to the nearest million and sum to the +$3,986m. P/B 1.604× on Worker regular BRK.B $576.33 (unrounded 1.604453×) and 1.611× on quarter-end book (unrounded 1.611089×). The page rounds the live card to 1.60× and the quarter-end card to 1.61×. The $576.28 CNBC last is 1.604314×, which rounds to 1.604×, and the page card rounds to 1.60×. Quarter-end book on that last is 1.610950×, which rounds to 1.611×, and the page card rounds to 1.61×. Friday’s snapshot was $358.93 and 1.620×. An all-CNBC cross-check on the same Monday lasts also rounds to $359.21. Buybacks since 30 Sep stay $0. OXY and KHC stay at carrying value. CNBC lasts used where the Worker is not the mark: Apple $349.46, American Express $308.43, Coca-Cola $96.34, Bank of America $46.54, Chevron $212.02, Occidental $54.56, Moody’s $496.95, Chubb $378.46, Kraft Heinz $25.68, Delta $80.61, DaVita $159.57, Sirius XM $33.10, Lennar Class A $78.57, Kroger $70.32, VeriSign $326.41, Liberty Live Series C $114.29, Ally $36.70, New York Times $72.74, Bending Spoons $42.34, Liberty Live Series A $111.62, Nucor $266.56, Louisiana-Pacific $78.44, Capital One $177.74, Macy’s $19.54, NVR $5,569.08, Lennar Class B $76.43, Jefferies $41.80, D.R. Horton $149.00. Worker after-hours GOOGL $288.30 and GOOG $284.30 are not the marks. CNBC GOOGL last is $287.75 and CNBC GOOG last is $283.98.",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "No filing dated 7–8 Dec; 0.955% notes still not stated as repaid",
+   "detail": "EDGAR submissions for Berkshire, CIK 0001067983, still lead with the 19 Nov Form 4 (accession 0001193125-26-468887, accepted 2026-11-19T23:15:11Z) and the yen-note 8-K (accession 0001193125-26-468549, accepted 2026-11-19T21:05:28Z). Warren E. Buffett’s CIK 0000315090 still leads with the 17 Nov Schedule 13D/A (accession 0001193125-26-465884) and the 17 Nov Form 4 (accession 0001193125-26-465872). An EFTS search for 8-K, Form 4, 144 and 13D/G on Berkshire Hathaway from 7–8 Dec returned no hits. An EFTS search on Buffett’s CIK from 5–8 Dec returned no hits. A Form 144 search for Buffett from 1–8 Dec returned no hits. A search for Warren E. Buffett from 2–8 Dec still returns only the 3 Dec Allianz N-PX/A (accession 0001438934-26-002654), already left off earlier scans. A search for 0.955% on Berkshire’s CIK from 20 Nov through 8 Dec returned no hits. The ¥73.4bn 0.955% notes were due 27 Nov 2026. No filing through this 8 Dec scan says they have been repaid. No estate share transfer is in a filing.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&owner=include&count=40"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Class B target average still $564.67",
+   "detail": "StockAnalysis Class B, fetched this scan: avg $564.67, low $510, median $556, high $628, 4 analysts, consensus Hold. The December column is still 1 Strong Buy / 2 Hold / 1 Sell. Price targets were last updated 22 Oct 2026. Data sources were last updated 20 Nov 2026. Last checked is still 4 Dec 2026. The page has rolled to the Monday close of $576.28 at 4:00 PM EST. Against that close the average is 2.01% lower, the low 11.50% lower, the median 3.52% lower and the high 8.97% higher. Those gaps are versus the CNBC last, not the Worker regular $576.33. The DBS row prints −6.30%. After-hours on that page is $577.73 at 7:26 PM EST and is not the scan price. No row is dated 7 or 8 Dec. Class A targets are unchanged at $826,601, Hold. That page shows the $865,565 close, which matches the Worker regular print, so the average is 4.50% lower. Its December column is still 1 Strong Buy / 1 Hold / 2 Sell. Data sources were last updated 9 Nov 2026. Last checked is now 7 Dec 2026. TipRanks still prints $628. dateModified is still 2026-11-20. It has not rolled off Friday’s $581.95 close, so the upside it prints is still 7.91%. Visible rating unchanged: Moderate Buy, 1 Buy / 1 Hold / 0 Sell. The DBS row still prints −7.21%. MarketBeat’s target is still $628 and the headline consensus is still Moderate Buy (1 Buy, 1 Hold). It prints $575.85 and upside of 9.06%. That print is not the scan price. Third-party; aggregators disagree.",
+   "url": "https://stockanalysis.com/stocks/brk.b/forecast/"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "No new Berkshire release; homepage still 1 Dec",
+   "detail": "No new Berkshire, Abel, or Howard Buffett statement on berkshirehathaway.com. The home page news-releases line still says Updated December 1, 2026. The 2026 news index still leads with 1 Dec. The reports menu still says Updated November 7, 2026. The annual-meeting menu line still reads Updated December 4, 2026. sharehold.html still says the 2027 Shareholder Meeting will be held on May 1, 2027, and more details will follow. letters/2026ltr.pdf still returns 404. Buybacks since 30 Sep stay $0. OXY and KHC stay at carrying value.",
+   "url": "https://www.berkshirehathaway.com/"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "No new share transfer in a filing; 7 Dec commentary not used",
+   "detail": "The Motley Fool (Matt Frankel, 7 Dec 2026, 10:11 AM EST) restates the existing plan to give the Berkshire shares to four foundations by 31 Dec 2034 and values the stake at about $157 billion at 1 Dec closes. That dollar figure is the author’s. No Form 4 or 13D/A dated 7 or 8 Dec records a transfer. Benzinga (Chris Katje, 7 Dec 2026, 4:27 PM ET) speculates about future portfolio changes. Those predictions are not a filing and are not used. The Observer piece dated 6 Dec that says roughly $2 billion of buybacks in October was already left off the 7 Dec scan. That October amount is still not in a filing. Buybacks since 30 Sep stay $0.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315090&owner=include&count=40"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "No new CNBC Berkshire clip dated 7–8 Dec",
+   "detail": "No new Berkshire, Abel, Buffett or CNBC clip dated 7–8 Dec is added. Sara Blakely (4 Dec), James Quincey (3 Dec), Jim Cramer (2 Dec) and the earlier tribute clips are already on the page and are not repeated. CNBC Markets Now dated 7 Dec is a general market recap and is not added. Greg Abel’s Squawk Box interview is dated 2 Sep 2026 and is not added.",
+   "url": "https://www.cnbc.com/warren-buffett-watch/"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Tokyo Tuesday session is open at this fetch",
+   "detail": "CNBC at 9:31 AM JST, status REG_MKT, is an early-session print and is outside live BV: Mitsubishi ¥5,268, Mitsui ¥4,610, Itochu ¥2,282.50, Marubeni ¥4,665, Sumitomo ¥1,604. USD/JPY on CNBC was 160.29 at 7:46 PM EST. That FX print is not in the BV math.",
+   "url": "https://www.cnbc.com/quotes/JPY="
+  },
+  {
    "date": "2026-12-07",
    "headline": "BRK.B Worker regular last sale still $581.465",
    "detail": "Monday light refresh. The US cash session for Mon 7 Dec has not opened. It is Sunday evening in New York. Quotes were fetched at 19:50 ET on Sun 6 Dec (08:50 SGT on Mon 7 Dec; Worker fetched_et 2026-12-06 19:50:55 ET). The Worker session label was Market closed. Scan P/B uses the Micron shared Worker regular last sale, BRK.B $581.465 at 15:59:59 ET on Fri 4 Dec (04:59 SGT on 5 Dec). That regular print is unchanged from the 5 Dec scan. Worker prev_close is still $574.46 dated 3 Dec. The regular change versus that previous close is still +$7.005 / +1.2194% (feed pct +1.2194%). The regular print matches Nasdaq’s closed print of $581.465 (market status Closed; last trade timestamp Dec 4, 2026; change +$7.005 / +1.22%). Nasdaq no longer shows a secondary after-hours print. The regular print is $0.485 under the CNBC last of $581.95. Worker main is the Friday after-hours print $583.06 at 19:59:17 ET (change +$1.595 / +0.2743% versus the regular print). That print is not the scan P/B. CNBC last is still $581.95 (+$7.49 / +1.30% vs previous close $574.46; open $581.25, high $585.00, low $578.37, volume 3,609,948; status POST_MKT; last_timedate 12/04/26 EST). CNBC’s extended field now prints pre-market $581.90 dated 12/05/26. That is not the scan price. StockAnalysis shows the Friday close $581.95 at 4:00 PM EST and after-hours $583.06 at 7:59 PM EST, which matches the Worker after-hours print. MarketBeat still prints $581.24. That print is not the scan price. Friday’s high $585.00 is below the Nasdaq 52-week high of $596.92 (range $464.01–$596.92). BRK.A Worker regular is still $873,200 at 16:00:00 ET, with no extended print. Change versus prev_close $862,800 dated 3 Dec is still +$10,400 / +1.2054%. CNBC Class A last is $873,200.15 (status REG_MKT, time 12/05/26 EST). StockAnalysis Class A after-hours is $872,062 at 7:00 PM EST. Nasdaq’s Class A primary print of $868,915.04 is not used. The Worker allowlist is unchanged. AAPL still returns HTTP 400.",
@@ -1903,60 +1961,13 @@
    "date": "2026-12-01",
    "headline": "Tokyo Tuesday session was open at this fetch",
    "detail": "CNBC at 9:30 AM JST, status REG_MKT, is outside live BV: Mitsubishi ¥5,315, Mitsui ¥4,788, Itochu ¥2,347, Marubeni ¥4,795, Sumitomo ¥1,644. CNBC previous closes were ¥5,292, ¥4,756, ¥2,321.50, ¥4,766 and ¥1,643.50. USD/JPY on CNBC was 159.54 at 7:44 PM EST, change −0.05 / −0.0313%, previous 159.59. That FX print is not in the BV math."
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Light refresh: live BV still $360.69 per B share",
-   "detail": "Monday’s US cash session has not opened. Friday 27 Nov regular marks are unchanged, so this is a light refresh of the book-value snapshot. 30 Sep equity $761,368m ÷ 1,418,900 A-equivalent shares = $357.73. Worker GOOGL regular $274.78 / GOOG regular $272.44 and the other names at the Fri 27 Nov CNBC last still change fair value by +$7,986m pre-tax, +$6,309m after 21% tax. Live equity $767,677m. 13F mark-to-market $313,106m versus $304,197m at 30 Sep. Alphabet Class A is −$5,460m and Class C is −$1,857m versus the 30 Sep closes; the other fair-value lines net +$15,303m. Those three components are each rounded to the nearest million and sum to the +$7,986m. P/B 1.613× on Worker regular BRK.B $581.77 (unrounded 1.612931×) and 1.626× on quarter-end book (unrounded 1.626297×). The page rounds the live card to 1.61× and the quarter-end card to 1.63×. The $580.79 close is 1.610214×, which rounds to 1.610×, and the page card rounds to 1.61×. Quarter-end book on that close is 1.623557×, which rounds to 1.624×, and the page card rounds to 1.62×. An all-CNBC cross-check still rounds to $360.70. Buybacks since 30 Sep stay $0. OXY and KHC stay at carrying value.",
-   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "BRK.B Worker regular last sale still $581.77",
-   "detail": "Fri 27 Nov regular half-session, re-fetched Sun 29 Nov at 19:40 ET (08:40 SGT Mon 30 Nov). The Worker session label was Market closed. The regular print at 12:59:59 ET is the scan P/B price. It is unchanged, and it is $0.98 above the $580.79 close. Worker prev_close is $579.32 dated 25 Nov. The regular change versus that previous close is +$2.45 / +0.42% (feed pct +0.4229%). Worker main is still after-hours $582.78 at 16:57:39 ET on 27 Nov (change +$1.01 / +0.17% versus the regular print; feed pct +0.1736%). That print is not the scan P/B. CNBC last is $580.79 and CNBC extended is $582.90. Yahoo’s 27 Nov daily close is $580.79 (open $580.48, high $583.73, low $579.50, volume 2,484,400). There is no 30 Nov bar. Nasdaq’s last sale is $581.76, $0.01 under the Worker regular print. BRK.A Worker regular, CNBC last and the StockAnalysis close are $872,790. The 52-week range on CNBC is still $464.01–$596.92.",
-   "url": "https://micron-dashboard.cashcache.workers.dev/api/quote?symbol=BRK.B"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "CNBC: Oregon high court reviewing PacifiCorp wildfire case",
-   "detail": "CNBC Buffett Watch, Alex Crippen, Sat 28 Nov 2026, 8:46 a.m. EST. PacifiCorp and plaintiffs’ lawyers welcome a wider Oregon Supreme Court review of a 2023 trial. CNBC says a jury awarded more than one billion in damages, and that if the plaintiffs prevail PacifiCorp could face tens of billions of dollars in claims. Those damage lines are CNBC’s, not a Berkshire filing. PacifiCorp’s release of 21 Nov 2026 says the court on Friday expanded review of the James case and set oral argument for 6 Apr 2027, and that the company has resolved nearly 90% of known claims, totaling $2.3 billion, for fires other than Beachie Creek/Santiam Canyon. The court order, signed by Chief Justice Meagan A. Flynn on 20 Nov 2026, sets supplemental briefs for 11 Jan 2027 and response briefs for 8 Feb 2027. The order’s text sets oral argument for 6 Apr 2026 at 1:30 p.m. That date is already past the signature and does not match the company’s 6 Apr 2027, so this page does not state one argument date. The same CNBC piece says the Bending Spoons investment is almost $1.4 billion. The 16 Nov 13F shows 20,689,655 public shares and a filed value of $689,379,305. The $1.4 billion figure is not used. CNBC’s cash box prints $377.4 billion and, separately, $352.3 billion excluding rail cash and subtracting T-bills payable. Only the $352.3 billion line matches a figure on this page. The 10-Q cash and T-bills net of the unsettled payable remain $356.9bn.",
-   "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Class B target average still $564.67",
-   "detail": "StockAnalysis Class B, fetched this scan: avg $564.67, low $510, median $556, high $628, 4 analysts, consensus Hold. The November column is still 1 Strong Buy / 2 Hold / 1 Sell. The price-target line is still last updated 22 Oct 2026. The data-sources line and last checked are still 20 Nov 2026. Against the $580.79 close shown at 1:00 PM EST, the average is 2.78% lower, the low 12.19% lower, the median 4.27% lower and the high 8.13% higher. The visible table still leads with Kevin Heal, Argus, Hold, downgrade, no target, 20 Nov 2026. The DBS row still prints −7.02%. After-hours on that page is $582.90 at 4:57 PM EST. Class A targets are unchanged at $826,601, Hold, last updated 9 Nov 2026, last checked still 23 Nov 2026. Against the $872,790 close, the average is 5.29% lower. TipRanks’ average is still $628. dateModified is still 2026-11-20. Its last price has rolled to Friday’s $580.79 close, so the upside it prints is now 8.13% (it was 8.40% versus $579.32). The DBS row now prints −7.02% and stays outside that average. MarketBeat is still Hold (1 Buy, 2 Hold) and $628, with 8.13% upside versus the $580.79 close it prints. Its page was last refreshed Sunday at 7:39 PM ET. Schema dateModified is still 2026-11-20. No row is dated 29 or 30 Nov. Third-party; aggregators disagree.",
-   "url": "https://stockanalysis.com/stocks/brk.b/forecast/"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "No new Berkshire filing; 0.955% notes not stated as repaid",
-   "detail": "EDGAR submissions, CIK 0001067983, still lead with Charlotte Guyman’s Form 4 (accession 0001193125-26-468887, accepted 2026-11-19T23:15:11Z) and the yen-note 8-K (accession 0001193125-26-468549, accepted 2026-11-19T21:05:28Z). No filing is dated 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 or 30 Nov. No 8-K, 424B2/5, FWP, Form 4, 13D/G or 13F since those two. The ¥73.4bn 0.955% notes were due Fri 27 Nov 2026. That date has passed. The 19 Nov 8-K states that the ¥182.3bn notes were issued on 19 Nov. The 17 Nov 424B5 says net proceeds are for general corporate purposes, including refinancing these notes and the ¥23.0bn 0.203% notes due 25 Jan 2027. No filing through 30 Nov says the 0.955% notes have been repaid, so repayment is not stated.",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&owner=include&count=40"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "No new Berkshire release; no new letter",
-   "detail": "Berkshire’s 2026 news index still leads with the 16 Nov Thanksgiving release. The home page still says Updated November 16, 2026 on that news link and Updated November 7, 2026 on the reports menu. letters/2026ltr.pdf still returns 404. There is no new letter and no new gift. Buybacks since 30 Sep stay $0. OXY and KHC stay at carrying value. Share counts stay at the 30 Sep 13F.",
-   "url": "https://www.berkshirehathaway.com/news/2026news.html"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "No new Berkshire, Abel, or Buffett video",
-   "detail": "No new clip with a transcript was found. CNBC’s Look Ahead for 27 Nov 2026, published Sat 28 Nov 2026 at 12:00 a.m. EST, does not name Berkshire, Greg Abel or Warren Buffett in the returned description. CNBC Markets Now for 27 Nov 2026, already checked on Saturday, does not name Berkshire in the description. The YouTube section is unchanged.",
-   "url": "https://www.cnbc.com/video/2026/11/28/the-look-ahead-november-27-2026.html"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Tokyo Monday session was open at this fetch",
-   "detail": "CNBC at 9:26 AM JST, status REG_MKT, is not a close and is outside live BV: Mitsubishi ¥5,279, Mitsui ¥4,760, Itochu ¥2,325.50, Marubeni ¥4,735, Sumitomo ¥1,634.50. Friday’s CNBC previous closes were ¥5,155, ¥4,688, ¥2,305.50, ¥4,649 and ¥1,594.50. USD/JPY on CNBC was 159.54 at 7:41 PM EST, change −0.01 / −0.0063%, previous 159.55. That FX print is not in the BV math."
   }
  ],
  "comingUp": [
   {
    "date": "Mon 25 Jan 2027",
    "event": "0.203% yen notes mature",
-   "detail": "¥23.0bn of 0.203% Senior Notes due 25 Jan 2027. The 17 Nov 424B5 says net proceeds are for general corporate purposes, including refinancing these notes and the 0.955% notes due 27 Nov 2026. That 27 Nov 2026 maturity date has passed. No filing dated 20 Nov through 7 Dec, re-checked on this 7 Dec scan, says the 0.955% notes have been repaid.",
+   "detail": "¥23.0bn of 0.203% Senior Notes due 25 Jan 2027. The 17 Nov 424B5 says net proceeds are for general corporate purposes, including refinancing these notes and the 0.955% notes due 27 Nov 2026. That 27 Nov 2026 maturity date has passed. No filing dated 20 Nov through 8 Dec, re-checked on this 8 Dec scan, says the 0.955% notes have been repaid.",
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526465047/d86634d424b5.htm"
   },
   {
@@ -1968,13 +1979,13 @@
   {
    "date": "Unconfirmed (third-party)",
    "event": "Q4 2026 results and annual report",
-   "detail": "Berkshire’s 2026 news index, re-checked this scan, now leads with the 1 Dec release. No Q4 or annual-report date is posted. TipRanks, fetched this scan at https://www.tipranks.com/stocks/brk.b/earnings, still estimates 22 Feb 2027 and marks it TBA, not confirmed, based on past reporting. The page dateModified is still 7 Nov 2026. The quote on that page has rolled to the 4 Dec close of $581.95 at Dec 4, 4:00 PM EST (05:00 SGT on 5 Dec). The page was fetched this scan. Third-party calendar, not a Berkshire date. Q4 2025 was released 28 Feb 2026.",
+   "detail": "Berkshire’s 2026 news index, re-checked this scan, now leads with the 1 Dec release. No Q4 or annual-report date is posted. TipRanks, fetched this scan at https://www.tipranks.com/stocks/brk.b/earnings, still estimates 22 Feb 2027 and marks it TBA, not confirmed, based on past reporting. The page dateModified is still 7 Nov 2026. The quote on that page is still the 4 Dec close of $581.95 at Dec 4, 4:00 PM EST (05:00 SGT on 5 Dec). Fetched this 8 Dec scan, it has not rolled to Monday’s close. Third-party calendar, not a Berkshire date. Q4 2025 was released 28 Feb 2026.",
    "url": "https://www.tipranks.com/stocks/brk.b/earnings"
   },
   {
    "date": "Sat 1 May 2027",
    "event": "Annual meeting",
-   "detail": "Berkshire’s 2026 shareholders-meeting visitor guide says the 2027 annual meeting will be on Saturday, May 1, and the back page says next year’s meeting is 1 May 2027. Company document, not a third-party calendar. Berkshire’s 1 Dec 2026 release says Berkshire and the Buffett family will honor Warren’s life at the next Berkshire annual meeting. The release does not announce a separate memorial date. Berkshire’s shareholder-meeting page, sharehold.html, now says the 2027 Shareholder Meeting will be held on May 1, 2027, and more details will follow. The home page dates that menu line Updated December 4, 2026. The date matches this visitor guide. No separate memorial date is on that page. CNBC on 5 Dec, citing the Associated Press, reports that Howard Buffett said a celebration of life by his father’s friends is planned for later. No date was given. That report is not a Berkshire announcement. Re-checked this 7 Dec scan: the home-page menu line is still Updated December 4, 2026.",
+   "detail": "Berkshire’s 2026 shareholders-meeting visitor guide says the 2027 annual meeting will be on Saturday, May 1, and the back page says next year’s meeting is 1 May 2027. Company document, not a third-party calendar. Berkshire’s 1 Dec 2026 release says Berkshire and the Buffett family will honor Warren’s life at the next Berkshire annual meeting. The release does not announce a separate memorial date. Berkshire’s shareholder-meeting page, sharehold.html, now says the 2027 Shareholder Meeting will be held on May 1, 2027, and more details will follow. The home page dates that menu line Updated December 4, 2026. The date matches this visitor guide. No separate memorial date is on that page. CNBC on 5 Dec, citing the Associated Press, reports that Howard Buffett said a celebration of life by his father’s friends is planned for later. No date was given. That report is not a Berkshire announcement. Re-checked this 8 Dec scan: the home-page menu line is still Updated December 4, 2026.",
    "url": "https://www.berkshirehathaway.com/meet01/visguide2026.pdf"
   }
  ],
